@@ -159,6 +159,12 @@ def scan_options(p):
                     "they will run.")
     g.add_option("--secure", action="store_true", default=False,
                  help="Try to use 'secure' port number <1024 for client [False]")
+    g.add_option("--lockholdmin", type="int", default=0, metavar="SECONDS",
+                 help="A client that stops renewing keeps its byte-range locks "
+                 "for at least SECONDS after it goes silent [0: not checked]")
+    g.add_option("--lockreleasemax", type="int", default=0, metavar="SECONDS",
+                 help="A client that stops renewing loses its byte-range locks "
+                 "within SECONDS after it goes silent [0: lease + 15]")
     p.add_option_group(g)
 
 

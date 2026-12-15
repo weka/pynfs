@@ -5,6 +5,8 @@ __all__ = ["st_exchange_id.py", # draft 21
            "st_destroy_session.py",
            "st_destroy_clientid.py",
            "st_reclaim_complete.py",
+           "st_reclaim_reboot.py",
+           "st_lock_range.py",
            "st_secinfo_no_name.py",
            "st_secinfo.py",
            "st_sequence.py",
