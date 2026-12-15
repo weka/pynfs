@@ -499,6 +499,7 @@ def json_printresults(tests, file_name, suite='all'):
             elif t.result == TEST_OMIT:
                 skipped += 1
                 test["skipped"] = 1
+                test["skip_message"] = t.result.msg
 
             data["testcase"].append(test)
 
